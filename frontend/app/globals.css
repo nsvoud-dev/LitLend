@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-deep: #0a0b14;
+  --accent-blue: #00f2ff;
+  --accent-silver: #b8b8b8;
+}
+
+body {
+  background: transparent;
+  color: #e2e8f0;
+  -webkit-font-smoothing: antialiased;
+  font-feature-settings: "rlig" 1, "calt" 1;
+}
